@@ -6,6 +6,7 @@ As a student, i want to view marks so that i know what i got in the examination.
 ## USER STORY:3
 As a student, i want to view right answers so that i can correct myself.
 ## USER STORY:4
+As a admin, i want to handle all students (enable/disable/remove) so that i can make sure the students who can sit for the exam.
 ## USER STORY:5
 ## USER STORY:6
 ## USER STORY:7

@@ -12,4 +12,5 @@ As a admin, i want to add & remove questions so that i can decide the question o
 ## USER STORY:6
 As a admin, i want to view questions list so that i can decide which questions to give.
 ## USER STORY:7
+As a admin, i want to set a timer so that students can give exam on a given time.
 

@@ -22,18 +22,21 @@ As a admin, I want to handle all students (enable/disable/remove) so that I can 
    ### Success:refer to the list of students page.
    ### Failure:Failure-remain on the same page and display message:
           * "Service unavailable – please try again later."
-   
+  
+     
+## USER STORY:6
+As a admin, I want to view questions list so that I can decide which questions to give.
+   ### Success:refer to the questions list page.
+   ### Failure: remain on the same page and display message:
+          * "Service unavailable – please try again later."
+
+
+
 ## USER STORY:5
 As a admin, I want to add & remove questions so that I can decide the question on which the student will give his/her answers.
    ### Success:add/remove the question on/from question list and display message:
           * "successfully added"  
           * "successfully removed".
-   ### Failure: remain on the same page and display message:
-          * "Service unavailable – please try again later."
-     
-## USER STORY:6
-As a admin, I want to view questions list so that I can decide which questions to give.
-   ### Success:refer to the questions list page.
    ### Failure: remain on the same page and display message:
           * "Service unavailable – please try again later."
 

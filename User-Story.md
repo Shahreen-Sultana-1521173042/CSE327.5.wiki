@@ -10,5 +10,6 @@ As a admin, i want to handle all students (enable/disable/remove) so that i can 
 ## USER STORY:5
 As a admin, i want to add & remove questions so that i can decide the question on which the student will give his/her answers.
 ## USER STORY:6
+As a admin, i want to view questions list so that i can decide which questions to give.
 ## USER STORY:7
 

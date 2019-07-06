@@ -8,6 +8,7 @@ As a student, i want to view right answers so that i can correct myself.
 ## USER STORY:4
 As a admin, i want to handle all students (enable/disable/remove) so that i can make sure the students who can sit for the exam.
 ## USER STORY:5
+As a admin, i want to add & remove questions so that i can decide the question on which the student will give his/her answers.
 ## USER STORY:6
 ## USER STORY:7
 
